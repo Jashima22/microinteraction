@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SignUp Microinteraction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="signup_form">
+    <div class="heading">
+      <h1>SignUp</h1>
+      <p id="heading_txt">Fill in all informations</p>
+    </div>
+    <form>
+      <div class="input_container active">
+        <input type="email" class="input_field" id="user_email" placeholder="Enter your email">
+        <button class="submit_btn" type="button" id="submitBtn">
+          <span class="icon">
+            <img src="images/1.png" alt="Mail">
+          </span>
+          <span class="icon">
+            <img src="images/2.png" alt="Next">
+          </span>
+        </button>
+      </div>
+
+      <div class="input_container">
+        <input type="password" class="input_field" id="user_password" placeholder="Enter your password">
+        <button class="submit_btn" type="button" id="submitBtn2">
+          <span class="icon">
+            <img src="images/3.png" alt="Lock">
+          </span>
+          <span class="icon">
+            <img src="images/2.png" alt="Next">
+          </span>
+        </button>
+      </div>
+
+      <div class="input_container">
+        <input type="password" class="input_field" id="user_confirm_password" placeholder="Confirm your password">
+        <button class="submit_btn confirm" type="button" id="submitBtn3">
+          <span class="icon">
+            <img src="images/3.png" alt="Lock">
+          </span>
+          <span class="icon">
+            <img src="images/2.png" alt="Confirm">
+          </span>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
